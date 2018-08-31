@@ -24,12 +24,12 @@ When a reviewer marks a file as “Send Comments”, a notification email will a
 # Installation Instructions
 1. Create a new folder to install the Course Folder Review Process
 
-2. Make a copy of the "Course Folder Review Process" spreadsheet file into the installation folder and edit its contents to reflect your needs
+2. Make a copy of the [Course Folder Review Process](https://docs.google.com/spreadsheets/d/1otQdGC4PG3XEXl-iFDGiWz17b16K6m5kULJQhGHzrMc/edit?usp=sharing) spreadsheet file into the installation folder and edit its contents to reflect your needs. 
 
 3. Edit the script embedded in the spreadsheet (From menu: Tools -> Script Editor)
 
 4. In the Install.gs script, insert the new Configuration spreadsheet file Id in the variable "configurationFileId". 
-You can obtain a file Id from the browser Url: https://docs.google.com/spreadsheets/d/{the id will be here}/edit#gid=0
+You can obtain a file Id from the browser Url: https://docs.google.com/spreadsheets/d/{the_id_will_be_here}/edit#gid=0
 
 5. Publish (Deploy as Web App) and take note of the web app URL for future references. Select
 a) Execute the app as: User accessing the web app

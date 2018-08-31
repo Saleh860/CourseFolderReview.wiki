@@ -46,8 +46,10 @@ You can obtain a file Id from the browser Url: https://docs.google.com/spreadshe
 7. Give all users read-only access to the installation folder
 
 8. Give reviewers edit access to the following files:
-a) Review Sheet
-b) Course Folder Review Process Log
+
+   a. Review Sheet
+
+   b. Course Folder Review Process Log
 
 9. Open the automatically generated Course Folder Submission Form" and when prompted, Restore the missing upload folder.
 

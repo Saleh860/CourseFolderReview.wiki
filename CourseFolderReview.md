@@ -37,9 +37,9 @@ You can obtain a file Id from the browser Url: https://docs.google.com/spreadshe
 
 5. Publish (Deploy as Web App) and take note of the web app URL for future references. Select
 
-a) Execute the app as: User accessing the web app
+   a. Execute the app as: User accessing the web app
 
-b) Who has access to the app: Anyone
+   b. Who has access to the app: Anyone
 
 6. Run the "install" function once. When asked, authorize the script as needed
 
